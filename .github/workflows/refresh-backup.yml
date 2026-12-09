@@ -1,0 +1,100 @@
+name: Refresh static backup from live grhappenings.com
+
+# Downloads the CURRENT LIVE static files of https://grhappenings.com, strips
+# Cloudflare's edge injections (analytics beacon, email obfuscation), applies
+# the backup edits (noindex, robots Disallow, no github.io->apex redirect,
+# small footer "Backup copy" note) and publishes to the gh-pages branch of
+# this repo, which GitHub Pages serves. Manual runs only; no schedule.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-backup
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this backup repo (gh-pages)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: backup
+
+      - name: Check out live-site source list (gr-concerts main, file list only)
+        uses: actions/checkout@v4
+        with:
+          repository: kjt8bhsyh6-sketch/gr-concerts
+          ref: main
+          path: src
+
+      - name: Download live files and apply backup edits
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          (cd src && git ls-files) | grep -v -E '^(worker|scripts|docs|data|\.github)/' \
+            | grep -v -E '^(\.gitignore|EDITING\.md|_headers|_redirects)$' > files.txt
+          while read -r f; do
+            mkdir -p "out/$(dirname "$f")"
+            curl -sfL -o "out/$f" "https://grhappenings.com/$f" || { echo "download failed: $f"; exit 1; }
+          done < files.txt
+          python3 - <<'PY'
+          import re
+          files = [l.strip() for l in open('files.txt') if l.strip()]
+          REDIR = re.compile(r'<script>\(function\(l\)\{var h=l\.hostname.*?location\)</script>', re.S)
+          NOTE = ('<p class="backup-note">Backup copy of <a href="https://grhappenings.com/">grhappenings.com</a>. '
+                  'Some features, like sign-in and profiles, don\'t work here.</p>')
+          def cf_strip(s):
+              s = re.sub(r"<!-- Cloudflare Pages Analytics -->.*?<!-- Cloudflare Pages Analytics -->\s*", "", s, flags=re.S)
+              s = re.sub(r'<script data-cfasync="false" src="/cdn-cgi/scripts/[^\"]*email-decode\.min\.js">\s*</script>\s*', "", s)
+              def dec(m):
+                  h = m.group(1); k = int(h[:2], 16)
+                  return ''.join(chr(int(h[i:i+2], 16) ^ k) for i in range(2, len(h), 2))
+              s = re.sub(r'<a href="/cdn-cgi/l/email-protection[^"]*"[^>]*>\s*<span class="__cf_email__" data-cfemail="([0-9a-f]+)">.*?</span>\s*</a>',
+                         lambda m: '<a href="mailto:%s">%s</a>' % (dec(m), dec(m)), s, flags=re.S)
+              s = re.sub(r'<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="([0-9a-f]+)">.*?</a>',
+                         lambda m: dec(m), s, flags=re.S)
+              return s
+          for f in files:
+              if not f.endswith('.html') or f == 'google393e03b9e38bff9b.html':
+                  continue
+              p = 'out/' + f
+              s = cf_strip(open(p, encoding='utf-8', newline='').read())
+              s = REDIR.sub('', s)
+              if '<head>' in s and 'name="robots"' not in s:
+                  s = s.replace('<head>', '<head>\n<meta name="robots" content="noindex, nofollow">', 1)
+              if '</footer>' in s and 'backup-note' not in s:
+                  s = s.replace('</footer>', NOTE + '\n</footer>', 1)
+              open(p, 'w', encoding='utf-8', newline='').write(s)
+          PY
+          touch out/.nojekyll
+          printf 'User-agent: *\nDisallow: /\n' > out/robots.txt
+
+      - name: Checks
+        run: |
+          set -euo pipefail
+          for f in out/index.html out/sports.html out/seasonal.html out/about.html out/privacy.html out/terms.html out/support.html out/app-privacy.html out/fo-verify.html; do
+            grep -q 'name="robots" content="noindex, nofollow"' "$f" || { echo "missing noindex: $f"; exit 1; }
+          done
+          if grep -lq 'l.replace("https://grhappenings.com"' out/*.html; then echo "redirect script still present"; exit 1; fi
+          if grep -lq 'cdn-cgi' out/*.html; then echo "Cloudflare edge injection still present"; exit 1; fi
+          grep -q 'Disallow: /' out/robots.txt
+          test ! -e out/CNAME
+          test ! -e out/worker
+
+      - name: Publish to gh-pages
+        run: |
+          set -euo pipefail
+          cd backup
+          git rm -rq --ignore-unmatch . >/dev/null || true
+          cp -a ../out/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Backup already up to date."; exit 0; fi
+          git commit -m "Refresh static backup from live grhappenings.com ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:gh-pages
