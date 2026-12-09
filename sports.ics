@@ -1,0 +1,1446 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GR Concerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grand Rapids Sports
+X-WR-TIMEZONE:America/Detroit
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Detroit
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-08-grand-rapids-gold-vs-wisconsin-herd@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20261208T190000
+DTEND;TZID=America/Detroit:20261208T220000
+SUMMARY:Grand Rapids Gold vs. Wisconsin Herd
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-grand-rapids-griffins-vs-milwaukee-admirals@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20261218T190000
+DTEND;TZID=America/Detroit:20261218T220000
+SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-grand-rapids-griffins-vs-milwaukee-admirals@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20261219T190000
+DTEND;TZID=America/Detroit:20261219T220000
+SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-grand-rapids-gold-vs-osceola-magic@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20261227T150000
+DTEND;TZID=America/Detroit:20261227T180000
+SUMMARY:Grand Rapids Gold vs. Osceola Magic
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 3:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-great-lakes-invitational-semifinals-michig-e4qd4a@gr-concer
+ ts
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=America/Detroit:20261229T153000
+DTEND;TZID=America/Detroit:20261229T183000
+SUMMARY:Great Lakes Invitational — Semifinals: Michigan Tech vs. Western M
+ ichigan (3:30 PM) & Michigan State vs. Lindenwood (7:00 PM)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (NCAA)\, 3:30 PM & 7:00 PM. Tickets/info: https://www.v
+ anandelarena.com/events/2026/great-lakes-invitational (confirm details wi
+ th the venue)
+URL:https://www.vanandelarena.com/events/2026/great-lakes-invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-great-lakes-invitational-third-place-game-1e6jum@gr-concert
+ s
+DTSTAMP:20261023T120000Z
+DTSTART;TZID=America/Detroit:20261230T153000
+DTEND;TZID=America/Detroit:20261230T183000
+SUMMARY:Great Lakes Invitational — Third-Place Game (3:30 PM) & Championsh
+ ip Game (7:00 PM)
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (NCAA)\, 3:30 PM & 7:00 PM. Tickets/info: https://www.v
+ anandelarena.com/events/2026/great-lakes-invitational (confirm details wi
+ th the venue)
+URL:https://www.vanandelarena.com/events/2026/great-lakes-invitational
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-grand-rapids-griffins-vs-milwaukee-admirals@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20261231T180000
+DTEND;TZID=America/Detroit:20261231T210000
+SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 6:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-grand-rapids-gold-vs-windy-city-bulls@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270101T190000
+DTEND;TZID=America/Detroit:20270101T220000
+SUMMARY:Grand Rapids Gold vs. Windy City Bulls
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-grand-rapids-gold-vs-windy-city-bulls@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270102T190000
+DTEND;TZID=America/Detroit:20270102T220000
+SUMMARY:Grand Rapids Gold vs. Windy City Bulls
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-grand-rapids-gold-vs-long-island-nets@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270105T190000
+DTEND;TZID=America/Detroit:20270105T220000
+SUMMARY:Grand Rapids Gold vs. Long Island Nets
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-grand-rapids-gold-vs-college-park-skyhawks@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270106T190000
+DTEND;TZID=America/Detroit:20270106T220000
+SUMMARY:Grand Rapids Gold vs. College Park Skyhawks
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-grand-rapids-rise-vs-orlando-valkyries@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270107T190000
+DTEND;TZID=America/Detroit:20270107T220000
+SUMMARY:Grand Rapids Rise vs. Orlando Valkyries
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-grand-rapids-gold-vs-college-park-skyhawks@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270108T190000
+DTEND;TZID=America/Detroit:20270108T220000
+SUMMARY:Grand Rapids Gold vs. College Park Skyhawks
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-grand-rapids-griffins-vs-iowa-wild@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270109T190000
+DTEND;TZID=America/Detroit:20270109T220000
+SUMMARY:Grand Rapids Griffins vs. Iowa Wild
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-grand-rapids-griffins-vs-rockford-icehogs@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270110T160000
+DTEND;TZID=America/Detroit:20270110T190000
+SUMMARY:Grand Rapids Griffins vs. Rockford IceHogs
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 4:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-grand-rapids-rise-vs-columbus-fury@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270114T190000
+DTEND;TZID=America/Detroit:20270114T220000
+SUMMARY:Grand Rapids Rise vs. Columbus Fury
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-grand-rapids-griffins-vs-hamilton-hammers@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270115T190000
+DTEND;TZID=America/Detroit:20270115T220000
+SUMMARY:Grand Rapids Griffins vs. Hamilton Hammers
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-grand-rapids-griffins-vs-hamilton-hammers@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270116T190000
+DTEND;TZID=America/Detroit:20270116T220000
+SUMMARY:Grand Rapids Griffins vs. Hamilton Hammers
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-grand-rapids-gold-vs-motor-city-cruise@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270119T190000
+DTEND;TZID=America/Detroit:20270119T220000
+SUMMARY:Grand Rapids Gold vs. Motor City Cruise
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-grand-rapids-griffins-vs-cleveland-monsters@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270120T190000
+DTEND;TZID=America/Detroit:20270120T220000
+SUMMARY:Grand Rapids Griffins vs. Cleveland Monsters
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-grand-rapids-rise-vs-minnesota-forge@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270128T190000
+DTEND;TZID=America/Detroit:20270128T220000
+SUMMARY:Grand Rapids Rise vs. Minnesota Forge
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-grand-rapids-griffins-vs-chicago-wolves@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270129T190000
+DTEND;TZID=America/Detroit:20270129T220000
+SUMMARY:Grand Rapids Griffins vs. Chicago Wolves
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-grand-rapids-rise-vs-atlanta-vibe@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270130T190000
+DTEND;TZID=America/Detroit:20270130T220000
+SUMMARY:Grand Rapids Rise vs. Atlanta Vibe
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-grand-rapids-griffins-vs-rockford-icehogs@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270131T160000
+DTEND;TZID=America/Detroit:20270131T190000
+SUMMARY:Grand Rapids Griffins vs. Rockford IceHogs
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 4:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-grand-rapids-gold-vs-westchester-knicks@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270202T190000
+DTEND;TZID=America/Detroit:20270202T220000
+SUMMARY:Grand Rapids Gold vs. Westchester Knicks
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-grand-rapids-griffins-vs-toronto-marlies@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270203T190000
+DTEND;TZID=America/Detroit:20270203T220000
+SUMMARY:Grand Rapids Griffins vs. Toronto Marlies
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-grand-rapids-gold-vs-westchester-knicks@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270205T190000
+DTEND;TZID=America/Detroit:20270205T220000
+SUMMARY:Grand Rapids Gold vs. Westchester Knicks
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-grand-rapids-griffins-vs-iowa-wild@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270206T190000
+DTEND;TZID=America/Detroit:20270206T220000
+SUMMARY:Grand Rapids Griffins vs. Iowa Wild
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-grand-rapids-gold-vs-laketown-squadron@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270209T190000
+DTEND;TZID=America/Detroit:20270209T220000
+SUMMARY:Grand Rapids Gold vs. Laketown Squadron
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-grand-rapids-gold-vs-laketown-squadron@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270211T190000
+DTEND;TZID=America/Detroit:20270211T220000
+SUMMARY:Grand Rapids Gold vs. Laketown Squadron
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-grand-rapids-griffins-vs-texas-stars@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270212T190000
+DTEND;TZID=America/Detroit:20270212T220000
+SUMMARY:Grand Rapids Griffins vs. Texas Stars
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-grand-rapids-gold-vs-raptors-905@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270213T190000
+DTEND;TZID=America/Detroit:20270213T220000
+SUMMARY:Grand Rapids Gold vs. Raptors 905
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-grand-rapids-rise-vs-omaha-supernovas@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270214T190000
+DTEND;TZID=America/Detroit:20270214T220000
+SUMMARY:Grand Rapids Rise vs. Omaha Supernovas
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-grand-rapids-rise-vs-dc-flight@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270224T190000
+DTEND;TZID=America/Detroit:20270224T220000
+SUMMARY:Grand Rapids Rise vs. DC Flight
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-grand-rapids-rise-vs-dallas-pulse@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270226T190000
+DTEND;TZID=America/Detroit:20270226T220000
+SUMMARY:Grand Rapids Rise vs. Dallas Pulse
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-grand-rapids-griffins-vs-texas-stars@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270227T190000
+DTEND;TZID=America/Detroit:20270227T220000
+SUMMARY:Grand Rapids Griffins vs. Texas Stars
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-grand-rapids-gold-vs-maine-celtics@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270302T110000
+DTEND;TZID=America/Detroit:20270302T140000
+SUMMARY:Grand Rapids Gold vs. Maine Celtics
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 11:00 AM. Tickets/info: https://ww
+ w.gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-grand-rapids-griffins-vs-texas-stars@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270303T190000
+DTEND;TZID=America/Detroit:20270303T220000
+SUMMARY:Grand Rapids Griffins vs. Texas Stars
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-grand-rapids-gold-vs-maine-celtics@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270304T190000
+DTEND;TZID=America/Detroit:20270304T220000
+SUMMARY:Grand Rapids Gold vs. Maine Celtics
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-grand-rapids-griffins-vs-iowa-wild@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270305T190000
+DTEND;TZID=America/Detroit:20270305T220000
+SUMMARY:Grand Rapids Griffins vs. Iowa Wild
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-grand-rapids-gold-vs-raptors-905@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270309T190000
+DTEND;TZID=America/Detroit:20270309T220000
+SUMMARY:Grand Rapids Gold vs. Raptors 905
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-10-grand-rapids-griffins-vs-cleveland-monsters@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270310T190000
+DTEND;TZID=America/Detroit:20270310T220000
+SUMMARY:Grand Rapids Griffins vs. Cleveland Monsters
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-17-grand-rapids-rise-vs-atlanta-vibe@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270317T190000
+DTEND;TZID=America/Detroit:20270317T220000
+SUMMARY:Grand Rapids Rise vs. Atlanta Vibe
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-grand-rapids-griffins-vs-rockford-icehogs@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270319T190000
+DTEND;TZID=America/Detroit:20270319T220000
+SUMMARY:Grand Rapids Griffins vs. Rockford IceHogs
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-grand-rapids-griffins-vs-milwaukee-admirals@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270320T190000
+DTEND;TZID=America/Detroit:20270320T220000
+SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-grand-rapids-gold-vs-long-island-nets@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270320T120000
+DTEND;TZID=America/Detroit:20270320T150000
+SUMMARY:Grand Rapids Gold vs. Long Island Nets
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 12:00 PM. Tickets/info: https://ww
+ w.gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-grand-rapids-rise-vs-los-angeles-thunder@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270321T190000
+DTEND;TZID=America/Detroit:20270321T220000
+SUMMARY:Grand Rapids Rise vs. Los Angeles Thunder
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-grand-rapids-griffins-vs-chicago-wolves@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270324T190000
+DTEND;TZID=America/Detroit:20270324T220000
+SUMMARY:Grand Rapids Griffins vs. Chicago Wolves
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-grand-rapids-griffins-vs-chicago-wolves@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270326T190000
+DTEND;TZID=America/Detroit:20270326T220000
+SUMMARY:Grand Rapids Griffins vs. Chicago Wolves
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-grand-rapids-gold-vs-osceola-magic@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270327T190000
+DTEND;TZID=America/Detroit:20270327T220000
+SUMMARY:Grand Rapids Gold vs. Osceola Magic
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
+ .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
+URL:https://www.gofevo.com/group/2026274315?ref=W
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02-grand-rapids-griffins-vs-colorado-eagles@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270402T190000
+DTEND;TZID=America/Detroit:20270402T220000
+SUMMARY:Grand Rapids Griffins vs. Colorado Eagles
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270402T183500
+DTEND;TZID=America/Detroit:20270402T213500
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-03-grand-rapids-griffins-vs-colorado-eagles@gr-concerts
+DTSTAMP:20261020T120000Z
+DTSTART;TZID=America/Detroit:20270403T190000
+DTEND;TZID=America/Detroit:20270403T220000
+SUMMARY:Grand Rapids Griffins vs. Colorado Eagles
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
+ venue.net/events/S (confirm details with the venue)
+URL:https://griffinshockey.evenue.net/events/S
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-03-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270403T140000
+DTEND;TZID=America/Detroit:20270403T170000
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270404T140000
+DTEND;TZID=America/Detroit:20270404T170000
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-grand-rapids-rise-vs-indy-ignite@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270404T190000
+DTEND;TZID=America/Detroit:20270404T220000
+SUMMARY:Grand Rapids Rise vs. Indy Ignite
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-grand-rapids-rise-vs-norcal-rumble@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270407T190000
+DTEND;TZID=America/Detroit:20270407T220000
+SUMMARY:Grand Rapids Rise vs. NorCal Rumble
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-grand-rapids-rise-vs-vegas-thrill@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270410T190000
+DTEND;TZID=America/Detroit:20270410T220000
+SUMMARY:Grand Rapids Rise vs. Vegas Thrill
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-13-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270413T183500
+DTEND;TZID=America/Detroit:20270413T213500
+SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270414T183500
+DTEND;TZID=America/Detroit:20270414T213500
+SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270415T120700
+DTEND;TZID=America/Detroit:20270415T150700
+SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 12:07 PM. Tickets/info: https://www
+ .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
+  the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-16-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270416T183500
+DTEND;TZID=America/Detroit:20270416T213500
+SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-17-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270417T140000
+DTEND;TZID=America/Detroit:20270417T170000
+SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270418T140000
+DTEND;TZID=America/Detroit:20270418T170000
+SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-grand-rapids-rise-vs-dc-flight@gr-concerts
+DTSTAMP:20261031T120000Z
+DTSTART;TZID=America/Detroit:20270418T190000
+DTEND;TZID=America/Detroit:20270418T220000
+SUMMARY:Grand Rapids Rise vs. DC Flight
+LOCATION:Van Andel Arena\, Grand Rapids\, MI
+DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
+ ams/grand-rapids-rise/schedule (confirm details with the venue)
+URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-27-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270427T183500
+DTEND;TZID=America/Detroit:20270427T213500
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-28-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270428T120700
+DTEND;TZID=America/Detroit:20270428T150700
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 12:07 PM. Tickets/info: https://www
+ .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
+  the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-29-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270429T183500
+DTEND;TZID=America/Detroit:20270429T213500
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261025T120000Z
+DTSTART;TZID=America/Detroit:20270430T183500
+DTEND;TZID=America/Detroit:20270430T213500
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-01-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270501T160000
+DTEND;TZID=America/Detroit:20270501T190000
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 4:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-02-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270502T140000
+DTEND;TZID=America/Detroit:20270502T170000
+SUMMARY:West Michigan Whitecaps vs. Lake County Captains
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-04-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270504T183500
+DTEND;TZID=America/Detroit:20270504T213500
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-05-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270505T183500
+DTEND;TZID=America/Detroit:20270505T213500
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-06-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270506T110000
+DTEND;TZID=America/Detroit:20270506T140000
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 11:00 AM. Tickets/info: https://www
+ .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
+  the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-07-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270507T183500
+DTEND;TZID=America/Detroit:20270507T213500
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-08-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270508T190500
+DTEND;TZID=America/Detroit:20270508T220500
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-09-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270509T140000
+DTEND;TZID=America/Detroit:20270509T170000
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-25-west-michigan-whitecaps-vs-dayton-dragons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270525T180500
+DTEND;TZID=America/Detroit:20270525T210500
+SUMMARY:West Michigan Whitecaps vs. Dayton Dragons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-26-west-michigan-whitecaps-vs-dayton-dragons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270526T110000
+DTEND;TZID=America/Detroit:20270526T140000
+SUMMARY:West Michigan Whitecaps vs. Dayton Dragons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 11:00 AM. Tickets/info: https://www
+ .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
+  the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-27-west-michigan-whitecaps-vs-dayton-dragons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270527T183500
+DTEND;TZID=America/Detroit:20270527T213500
+SUMMARY:West Michigan Whitecaps vs. Dayton Dragons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-28-west-michigan-whitecaps-vs-dayton-dragons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270528T183500
+DTEND;TZID=America/Detroit:20270528T213500
+SUMMARY:West Michigan Whitecaps vs. Dayton Dragons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-29-west-michigan-whitecaps-vs-dayton-dragons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270529T190500
+DTEND;TZID=America/Detroit:20270529T220500
+SUMMARY:West Michigan Whitecaps vs. Dayton Dragons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-30-west-michigan-whitecaps-vs-dayton-dragons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270530T180500
+DTEND;TZID=America/Detroit:20270530T210500
+SUMMARY:West Michigan Whitecaps vs. Dayton Dragons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-08-west-michigan-whitecaps-vs-wisconsin-timbe-f5h60n@gr-concer
+ ts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270608T183500
+DTEND;TZID=America/Detroit:20270608T213500
+SUMMARY:West Michigan Whitecaps vs. Wisconsin Timber Rattlers
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-09-west-michigan-whitecaps-vs-wisconsin-timbe-1whbsp@gr-concer
+ ts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270609T183500
+DTEND;TZID=America/Detroit:20270609T213500
+SUMMARY:West Michigan Whitecaps vs. Wisconsin Timber Rattlers
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-10-west-michigan-whitecaps-vs-wisconsin-timbe-1asqba@gr-concer
+ ts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270610T183500
+DTEND;TZID=America/Detroit:20270610T213500
+SUMMARY:West Michigan Whitecaps vs. Wisconsin Timber Rattlers
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-11-west-michigan-whitecaps-vs-wisconsin-timbe-1349hw@gr-concer
+ ts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270611T183500
+DTEND;TZID=America/Detroit:20270611T213500
+SUMMARY:West Michigan Whitecaps vs. Wisconsin Timber Rattlers
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-12-west-michigan-whitecaps-vs-wisconsin-timbe-1fut3z@gr-concer
+ ts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270612T190500
+DTEND;TZID=America/Detroit:20270612T220500
+SUMMARY:West Michigan Whitecaps vs. Wisconsin Timber Rattlers
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-13-west-michigan-whitecaps-vs-wisconsin-timbe-330q47@gr-concer
+ ts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270613T140000
+DTEND;TZID=America/Detroit:20270613T170000
+SUMMARY:West Michigan Whitecaps vs. Wisconsin Timber Rattlers
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-22-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270622T183500
+DTEND;TZID=America/Detroit:20270622T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-23-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270623T183500
+DTEND;TZID=America/Detroit:20270623T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-24-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270624T183500
+DTEND;TZID=America/Detroit:20270624T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270625T183500
+DTEND;TZID=America/Detroit:20270625T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-26-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270626T190500
+DTEND;TZID=America/Detroit:20270626T220500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-27-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270627T140000
+DTEND;TZID=America/Detroit:20270627T170000
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-16-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270716T190500
+DTEND;TZID=America/Detroit:20270716T220500
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-17-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270717T190500
+DTEND;TZID=America/Detroit:20270717T220500
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-west-michigan-whitecaps-vs-lansing-lugnuts@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270718T140000
+DTEND;TZID=America/Detroit:20270718T170000
+SUMMARY:West Michigan Whitecaps vs. Lansing Lugnuts
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270720T183500
+DTEND;TZID=America/Detroit:20270720T213500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-21-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270721T120500
+DTEND;TZID=America/Detroit:20270721T150500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 12:05 PM. Tickets/info: https://www
+ .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
+  the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-22-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270722T183500
+DTEND;TZID=America/Detroit:20270722T213500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-23-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270723T190500
+DTEND;TZID=America/Detroit:20270723T220500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-24-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270724T190500
+DTEND;TZID=America/Detroit:20270724T220500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-25-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270725T140000
+DTEND;TZID=America/Detroit:20270725T170000
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-03-west-michigan-whitecaps-vs-cedar-rapids-kernels@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270803T183500
+DTEND;TZID=America/Detroit:20270803T213500
+SUMMARY:West Michigan Whitecaps vs. Cedar Rapids Kernels
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-04-west-michigan-whitecaps-vs-cedar-rapids-kernels@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270804T183500
+DTEND;TZID=America/Detroit:20270804T213500
+SUMMARY:West Michigan Whitecaps vs. Cedar Rapids Kernels
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-05-west-michigan-whitecaps-vs-cedar-rapids-kernels@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270805T183500
+DTEND;TZID=America/Detroit:20270805T213500
+SUMMARY:West Michigan Whitecaps vs. Cedar Rapids Kernels
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-06-west-michigan-whitecaps-vs-cedar-rapids-kernels@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270806T183500
+DTEND;TZID=America/Detroit:20270806T213500
+SUMMARY:West Michigan Whitecaps vs. Cedar Rapids Kernels
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-07-west-michigan-whitecaps-vs-cedar-rapids-kernels@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270807T190500
+DTEND;TZID=America/Detroit:20270807T220500
+SUMMARY:West Michigan Whitecaps vs. Cedar Rapids Kernels
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-08-west-michigan-whitecaps-vs-cedar-rapids-kernels@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270808T140000
+DTEND;TZID=America/Detroit:20270808T170000
+SUMMARY:West Michigan Whitecaps vs. Cedar Rapids Kernels
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-17-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270817T183500
+DTEND;TZID=America/Detroit:20270817T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-18-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270818T183500
+DTEND;TZID=America/Detroit:20270818T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-19-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270819T183500
+DTEND;TZID=America/Detroit:20270819T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-20-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270820T183500
+DTEND;TZID=America/Detroit:20270820T213500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-21-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270821T190500
+DTEND;TZID=America/Detroit:20270821T220500
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-22-west-michigan-whitecaps-vs-great-lakes-loons@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270822T140000
+DTEND;TZID=America/Detroit:20270822T170000
+SUMMARY:West Michigan Whitecaps vs. Great Lakes Loons
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-31-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270831T183500
+DTEND;TZID=America/Detroit:20270831T213500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270901T183500
+DTEND;TZID=America/Detroit:20270901T213500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-02-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270902T183500
+DTEND;TZID=America/Detroit:20270902T213500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-03-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270903T183500
+DTEND;TZID=America/Detroit:20270903T213500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 6:35 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270904T190500
+DTEND;TZID=America/Detroit:20270904T220500
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 7:05 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-05-west-michigan-whitecaps-vs-fort-wayne-tincaps@gr-concerts
+DTSTAMP:20261201T120000Z
+DTSTART;TZID=America/Detroit:20270905T140000
+DTEND;TZID=America/Detroit:20270905T170000
+SUMMARY:West Michigan Whitecaps vs. Fort Wayne TinCaps
+LOCATION:LMCU Ballpark\, Grand Rapids\, MI
+DESCRIPTION:Baseball (MiLB\, High-A)\, 2:00 PM. Tickets/info: https://www.
+ milb.com/west-michigan/tickets/single-game-tickets (confirm details with 
+ the venue)
+URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
+END:VEVENT
+END:VCALENDAR
