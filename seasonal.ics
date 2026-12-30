@@ -7,49 +7,6 @@ X-WR-CALNAME:Grand Rapids Seasonal Events
 X-WR-TIMEZONE:America/Detroit
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:2026-11-18-grand-rapids-christkindl-markt@gr-seasonal
-DTSTAMP:20261019T120000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261225
-SUMMARY:Grand Rapids Christkindl Markt
-LOCATION:Downtown Market\, 435 Ionia Ave SW\, Grand Rapids\, MI
-DESCRIPTION:Holiday Market. Nov 18–Dec 24 · Wed 11 AM–8 PM\, Thu–Fri 11 AM
- –9 PM\, Sat 10 AM–9 PM\, Sun 10 AM–8 PM · closed Mon/Tue & Thanksgiving\;
-  special hours Nov 25 10 AM–5 PM\, Dec 21–23 11 AM–9 PM\, Dec 24 10 AM–3 
- PM. Info: https://christkindlmarktgr.com/ (confirm details with the organ
- izer)
-URL:https://christkindlmarktgr.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-18-holiday-market-at-studio-park@gr-seasonal
-DTSTAMP:20261019T120000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261224
-SUMMARY:Holiday Market at Studio Park
-LOCATION:Studio Park Piazza\, downtown\, Grand Rapids\, MI
-DESCRIPTION:Holiday Market. Nov 18–Dec 23 · Wed–Sun (closed Mon/Tue & Than
- ksgiving). Info: https://www.studioparkgr.com/holiday-market (confirm det
- ails with the organizer)
-URL:https://www.studioparkgr.com/holiday-market
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-holland-kerstmarkt-european-outdoor-christmas-mar@gr-season
- al
-DTSTAMP:20261023T120000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261220
-SUMMARY:Holland Kerstmarkt (European Outdoor Christmas Market)
-LOCATION:8th Street Marketplace\, 150 W 8th St\, Holland\, Grand Rapids\, 
- MI
-DESCRIPTION:Christmas Market. Select Fri–Sat Nov 20–Dec 19 · Fri 3–8 PM\, 
- Sat 9 AM–7 PM · free admission\, 45 artisan & food booths. Info: https://
- www.holland.org/kerstmarkt/ (confirm details with the organizer)
-URL:https://www.holland.org/kerstmarkt/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-23-enlighten-at-meijer-gardens@gr-seasonal
 DTSTAMP:20261019T120000Z
 DTSTART;VALUE=DATE:20261123
@@ -109,45 +66,14 @@ BEGIN:VEVENT
 UID:2026-11-27-crane-orchards-holiday-light-show@gr-seasonal
 DTSTAMP:20261117T120000Z
 DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270103
 SUMMARY:Crane Orchards Holiday Light Show
 LOCATION:Crane Orchards\, 6080 124th Ave\, Fennville\, Grand Rapids\, MI
-DESCRIPTION:Holiday Lights. Nov 27–Dec 27 · Wed & Thu 6–8 PM\, Fri & Sat 6
- –10 PM\, Sun 6–8 PM · closed Mon & Tue · drive-through\, pay at the gate.
-  Info: https://www.craneorchards.com/lightshow (confirm details with the 
- organizer)
+DESCRIPTION:Holiday Lights. Nov 27–Jan 2 · Wed & Thu 6–8 PM\, Fri & Sat 6–
+ 10 PM\, Sun 6–8 PM · closed Mon & Tue · drive-through\, pay at the gate. 
+ Info: https://www.craneorchards.com/lightshow (confirm details with the o
+ rganizer)
 URL:https://www.craneorchards.com/lightshow
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-santa-claus-meet-greet-at-meijer-gardens@gr-seasonal
-DTSTAMP:20261023T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261220
-SUMMARY:Santa Claus Meet & Greet at Meijer Gardens
-LOCATION:Frederik Meijer Gardens\, 1000 E Beltline Ave NE\, Grand Rapids\,
-  MI
-DESCRIPTION:Santa Visit. Saturdays Nov 28\, Dec 5\, 12\, 19 · 1–4 PM (incl
- uded with admission). Info: https://www.meijergardens.org/christmas-holid
- ay-traditions/ (confirm details with the organizer)
-URL:https://www.meijergardens.org/christmas-holiday-traditions/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-01-cultural-sounds-of-the-season-with-santa-at-meije@gr-season
- al
-DTSTAMP:20261102T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261216
-SUMMARY:Cultural Sounds of the Season with Santa at Meijer Gardens
-LOCATION:Frederik Meijer Gardens\, 1000 E Beltline Ave NE\, Grand Rapids\,
-  MI
-DESCRIPTION:Santa Visit. Tuesdays Dec 1\, 8 & 15 · 6–8 PM · seasonal music
-  and a visit with Santa. Info: https://www.meijergardens.org/events/cultu
- ral-sounds-of-the-season-with-santa/?occurrence=2026-12-01 (confirm detai
- ls with the organizer)
-URL:https://www.meijergardens.org/events/cultural-sounds-of-the-season-wit
- h-santa/?occurrence=2026-12-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -164,99 +90,6 @@ DESCRIPTION:Holiday Tea. Dec 3–Jan 31 · Thu 11 AM–5:30 PM\, Fri–Sun 10 AM
  stmas-winter-themed-menu (confirm details with the organizer)
 URL:https://www.highteagr.com/events/victorian-christmas-winter-themed-men
  u
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-magic-at-the-mill-at-windmill-island-gardens@gr-seasonal
-DTSTAMP:20261023T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261220
-SUMMARY:Magic at the Mill at Windmill Island Gardens
-LOCATION:Windmill Island Gardens\, 1 Lincoln Ave\, Holland\, Grand Rapids\
- , MI
-DESCRIPTION:Holiday Lights. Fri–Sat Dec 4–5\, 11–12\, 18–19 · 5–9 PM · 1\,
- 000 synchronized LED tulips\, Dutch street organ\, carousel & Sinterklaas
-  ($10 adults\, $5 ages 3–15\, advance tickets required). Info: https://ww
- w.windmillisland.com/magic-at-the-mill (confirm details with the organize
- r)
-URL:https://www.windmillisland.com/magic-at-the-mill
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-sensory-friendly-santa-meet-and-greet-at-meijer-g@gr-season
- al
-DTSTAMP:20261102T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261213
-SUMMARY:Sensory-Friendly Santa Meet and Greet at Meijer Gardens
-LOCATION:Frederik Meijer Gardens\, 1000 E Beltline Ave NE\, Grand Rapids\,
-  MI
-DESCRIPTION:Santa Visit. Sat Dec 5 & Sat Dec 12 · 10 AM–12 PM · calmer San
- ta visit designed for children with autism or sensory-processing disabili
- ties. Info: https://www.meijergardens.org/events/sensory-friendly-santa-m
- eet-and-greet/?occurrence=2026-12-05 (confirm details with the organizer)
-URL:https://www.meijergardens.org/events/sensory-friendly-santa-meet-and-g
- reet/?occurrence=2026-12-05
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-a-dramatic-reading-of-charles-dickens-a-christmas@gr-season
- al
-DTSTAMP:20261023T120000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261219
-SUMMARY:A Dramatic Reading of Charles Dickens' A Christmas Carol at High T
- ea GR
-LOCATION:High Tea GR\, 1522 Wealthy St SE\, Grand Rapids\, MI
-DESCRIPTION:Holiday Tea. Sun Dec 6 (2–4 PM) & Fri Dec 18 (5:30–8 PM). Info
- : https://www.highteagr.com/events/a-dramatic-reading-of-charles-dickens-
- a-christmas-carol (confirm details with the organizer)
-URL:https://www.highteagr.com/events/a-dramatic-reading-of-charles-dickens
- -a-christmas-carol
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-santa-visits-on-the-lowell-showboat-incl-nite-of-@gr-season
- al
-DTSTAMP:20261030T120000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261220
-SUMMARY:Santa Visits on the Lowell Showboat (incl. Nite of Cheer)
-LOCATION:Lowell Showboat\, 110 Riverwalk Plaza\, Lowell\, Grand Rapids\, M
- I
-DESCRIPTION:Santa Visit. Wed Dec 9 & 16 · 4:30–7 PM\; Fri Dec 11 Nite of C
- heer · Santa 4–7:30 PM\, cocoa & cookies 5:30–7:30 PM\; Sat Dec 12 & 19 ·
-  10 AM–1 PM · outdoor line. Info: https://www.discoverlowell.org/christma
- s-festivities/ (confirm details with the organizer)
-URL:https://www.discoverlowell.org/christmas-festivities/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-grand-rapids-ballet-the-nutcracker@gr-seasonal
-DTSTAMP:20261022T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261221
-SUMMARY:Grand Rapids Ballet – The Nutcracker
-LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, Grand
-  Rapids\, MI
-DESCRIPTION:Nutcracker. Dec 11–13 & 18–20 · Fri 7:30 PM\, Sat 2 & 7:30 PM\
- , Sun 2 PM. Info: https://grballet.com/grb_performance/the-nutcracker-202
- 6/ (confirm details with the organizer)
-URL:https://grballet.com/grb_performance/the-nutcracker-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-last-chance-holiday-market@gr-seasonal
-DTSTAMP:20261021T120000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Last Chance Holiday Market
-LOCATION:The Pyramid Scheme\, 68 Commerce Ave SW\, Grand Rapids\, MI
-DESCRIPTION:Holiday Market. Sun Dec 20 · starts 4 PM. Info: https://www.ti
- cketweb.com/event/last-chance-holiday-market-the-pyramid-scheme-tickets/1
- 4355814 (confirm details with the organizer)
-URL:https://www.ticketweb.com/event/last-chance-holiday-market-the-pyramid
- -scheme-tickets/14355814
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -288,6 +121,36 @@ DESCRIPTION:Winter Flower Show. Sat Jan 23 (sales 9 AM–5 PM\, display 12–5
  ty/ (confirm details with the organizer)
 URL:https://www.meijergardens.org/events/2027-orchid-show-presented-by-gra
  nd-valley-orchid-society/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-orchids-at-twilight-at-meijer-gardens@gr-seasonal
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Orchids at Twilight at Meijer Gardens
+LOCATION:Frederik Meijer Gardens\, 1000 E Beltline Ave NE\, Grand Rapids\,
+  MI
+DESCRIPTION:Evening Event. Sat Jan 23\, 2027 · 6–8 PM · after-hours Orchid
+  Show with live music\, light bites included · $35 (members save 10%). In
+ fo: https://www.meijergardens.org/events/orchids-at-twilight/?occurrence=
+ 2027-01-23 (confirm details with the organizer)
+URL:https://www.meijergardens.org/events/orchids-at-twilight/?occurrence=2
+ 027-01-23
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-beauty-and-the-beast-themed-afternoon-tea-at-high@gr-season
+ al
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beauty and the Beast Themed Afternoon Tea at High Tea GR
+LOCATION:High Tea GR\, 1522 Wealthy St SE\, Grand Rapids\, MI
+DESCRIPTION:Holiday Tea. Feb 4–28\, 2027 · Thu–Sun 10 AM–5:30 PM (last sea
+ ting 4 PM). Info: https://www.highteagr.com/events/beauty-and-the-beast-t
+ hemed-menu (confirm details with the organizer)
+URL:https://www.highteagr.com/events/beauty-and-the-beast-themed-menu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

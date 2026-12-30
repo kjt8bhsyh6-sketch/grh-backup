@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://grhappenings.com/</loc></url>
+  <url><loc>https://grhappenings.com/app</loc></url>
   <url><loc>https://grhappenings.com/seasonal</loc></url>
   <url><loc>https://grhappenings.com/sports</loc></url>
+  <url><loc>https://grhappenings.com/craft-shows</loc></url>
+  <url><loc>https://grhappenings.com/classes</loc></url>
+  <url><loc>https://grhappenings.com/submit</loc></url>
   <url><loc>https://grhappenings.com/about</loc></url>
+  <url><loc>https://grhappenings.com/sponsors</loc></url>
   <url><loc>https://grhappenings.com/privacy</loc></url>
   <url><loc>https://grhappenings.com/terms</loc></url>
+  <url><loc>https://grhappenings.com/guides/west-michigan-high-school-sports</loc></url>
+  <url><loc>https://grhappenings.com/guides/grand-rapids-craft-shows</loc></url>
+  <url><loc>https://grhappenings.com/guides/grand-rapids-classes-and-workshops</loc></url>
 </urlset>

@@ -47,7 +47,7 @@
   const nextDay = s => { const [y, m, d] = s.split('-').map(Number); const t = new Date(Date.UTC(y, m - 1, d + 1)); return t.toISOString().slice(0, 10).replace(/-/g, ''); };
   const PREFIX = { going: '★ Going: ', interested: '♥ Interested: ' };
   const ctitle = (e, mark) => (PREFIX[mark] || '') + e.name;
-  const desc = e => `${e.type}. ${e.when}. Info: ${e.link} (confirm details with the organizer)`;
+  const desc = e => `${e.type}. ${e.when}.` + (e.link ? ` Info: ${e.link}` : '') + ` (confirm details with the organizer)`;
   function gcal(e, mark) {
     const q = new URLSearchParams({ action: 'TEMPLATE', text: ctitle(e, mark), dates: `${ymd(e.sort)}/${nextDay(e.end || e.sort)}`,
       ctz: 'America/Detroit', location: e.location + ', Grand Rapids, MI', details: desc(e) });

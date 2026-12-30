@@ -124,7 +124,7 @@ footer{text-align:center;padding:2rem 1rem;color:var(--muted);font-size:.9rem}
 /* footer links + text pages (privacy / terms) */
 footer p{margin:.3rem 0}.mail-addr,.disclosure{font-size:.82rem}
 .footlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.2rem;margin-top:.8rem}
-.footlinks a{color:var(--navy);font-weight:700;text-decoration:none}.footlinks a:hover{text-decoration:underline}
+.footlinks a{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;color:var(--navy);font-weight:700;text-decoration:none}.footlinks a:hover{text-decoration:underline}
 /* X account only: https://x.com/GRHappen17. Never @grhappenings (Visit Grand Rapids, MN). */
 .xfoot{margin:.9rem 0 0}
 .xfoot a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;min-width:44px;padding:.4rem 1rem;border-radius:99px;border:1px solid var(--navy);background:#fff;color:var(--navy);font-weight:700;line-height:1.2;text-decoration:none}
@@ -311,3 +311,82 @@ a.read-tickets.b.primary:hover{background:var(--ms-hover);border-color:var(--ms-
   button.agenda-row{padding:.48rem .55rem .48rem .5rem;column-gap:.45rem;grid-template-columns:4.35rem minmax(0,1fr)}
   .workspace .day-h{padding:.4rem .6rem}
 }
+
+/* Submit an event (submit.html). Hints are #595959 so they clear 4.5:1 on #f7f7fb and on white.
+   Field borders are #7a7a8c (4.2:1 on white) so inputs clear the 3:1 non-text contrast minimum (WCAG 1.4.11). */
+.submit-page .signup form.submit-form{display:flex;flex-direction:column;align-items:stretch;gap:1rem;margin-top:.4rem}
+.submit-page .form-stack,.submit-page .submit-form{min-width:0}
+.submit-page .field{display:flex;flex-direction:column;gap:.3rem;min-width:0}
+.submit-page .field>label{font-weight:700;font-size:.9rem}
+.submit-page .hint,.submit-page .note,.submit-page .privacy-note,.submit-page label.hint{color:#595959;font-weight:400}
+.submit-page .field .hint,.submit-page .privacy-note,.submit-page label.hint{font-size:.8rem}
+.submit-page .note{font-size:.9rem}
+.submit-page footer{color:#595959}
+.submit-page .field input:not([type=radio]),.submit-page .field select{font:inherit;font-size:1rem;min-height:44px;padding:.5rem .7rem;border:1px solid #7a7a8c;border-radius:8px;background:#fff;color:var(--text);width:100%;max-width:100%;min-width:0;flex:0 0 auto}
+.submit-page .signup input[type=email]{flex:0 0 auto;width:100%}
+.submit-page .hint a{color:var(--navy);font-weight:700;text-decoration:underline}
+.submit-page #turnstile-label{font-weight:700;font-size:.9rem}
+.submit-page .price-set>.field{margin-top:.5rem}
+.submit-page .field input::placeholder{color:#595959;opacity:1}
+.submit-page .row-2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;min-width:0}
+.submit-page .row-2>.field{min-width:0}
+.submit-page .price-set{border:0;padding:0;margin:0;min-width:0}
+.submit-page .price-set>legend{font-weight:700;font-size:.9rem;padding:0}
+.submit-page .radio-row{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center}
+.submit-page .radio-row label{font-weight:600;display:inline-flex;align-items:center;gap:.45rem;min-height:44px;min-width:44px}
+.submit-page .radio-row input{width:1.25rem;height:1.25rem;accent-color:var(--navy)}
+.submit-page .turnstile-slot{min-height:65px;max-width:100%;border:1px solid #cfcfda;border-radius:8px;background:#fff;padding:.35rem}
+.submit-page .turnstile-slot:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+.submit-page .field-error{color:#b91c1c;font-size:.85rem;font-weight:600;margin:0}
+.submit-page .field.invalid input,.submit-page .field.invalid select{border-color:#b91c1c;background:#fef2f2}
+.submit-page .alert{border-radius:8px;padding:.85rem 1rem;margin:0 0 1rem;border:1px solid}
+.submit-page .alert-error{background:#fef2f2;border-color:#fecaca;color:#b91c1c}
+.submit-page .alert-ok{background:#f0fdf4;border-color:#bbf7d0;color:#166534}
+.submit-page .alert h3{margin:0 0 .35rem;font-size:1rem;border:0;padding:0}
+.submit-page .alert p{margin:0;font-size:.9rem}
+.submit-page .success-card{text-align:center;padding:1.5rem 1rem}
+.submit-page .success-card .check{font-size:2.5rem;line-height:1;margin-bottom:.5rem}
+.submit-page .form-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.25rem}
+.submit-page .success-card .form-actions{justify-content:center;margin-top:1rem}
+.submit-page #turnstile-retry{align-self:flex-start}
+.submit-page [hidden]{display:none !important}
+@media (max-width:520px){
+  .submit-page .row-2{grid-template-columns:1fr}
+}
+@media (max-width:380px){
+  .submit-page .turnstile-slot{min-height:140px}
+}
+@media (prefers-reduced-motion:reduce){
+  .submit-page,.submit-page *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+
+/* Founding sponsors page. Tier cards reuse .signup; these rules only place them. */
+.sp-tiers{display:grid;gap:1rem;margin:1rem 0;min-width:0}
+@media (min-width:700px){
+  .sp-tiers{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+}
+.doc .sp-tier{display:flex;flex-direction:column;margin-bottom:0;min-width:0}
+.doc .sp-tier.featured{border:2px solid var(--navy)}
+.sp-tier h3{margin:.1rem 0 .2rem;padding:0;border:0;font-size:1.2rem}
+.sp-price{margin:0 0 .6rem;font-size:1.6rem;font-weight:800;line-height:1.2}
+.sp-price span{font-size:1rem;font-weight:600;color:var(--muted)}
+.sp-tier ul{margin:.2rem 0 1rem;padding-left:1.2rem}
+.sp-tier li{margin:.25rem 0}
+a.btn.sp-btn{margin-top:auto;width:100%;min-height:48px;padding:.6rem .9rem;font-size:1rem;line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+.doc .sp-after{margin-top:1rem}
+.sp-contact a,.sp-terms{display:inline-flex;align-items:center;min-height:44px}
+
+/* MOCKUP v1 (get-the-app): Google Play trademark notice in the footer. */
+.footer-tm { margin: 4px 0 0; font-size: 0.8125rem; }
+
+/* Social links near the top (Mockup v2, Bill approved Sat Dec 26, 2026, 8:22 PM ET).
+   Desktop >=1150px: icon row in the header, left of Sign in. Below 1150px: compact dark strip under the header, aligned right. */
+.social-links{display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+.social-link{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.55);background:transparent;color:#fff;text-decoration:none}
+.social-link:hover{background:rgba(255,255,255,0.12)}
+.social-link:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.social-link svg{display:block}
+.mast .social-text{position:absolute;right:96px;top:50%;transform:translateY(-50%);z-index:5}
+.social-strip-text{background:var(--header-deep,#0e0e1c);display:flex;justify-content:flex-end;padding:4px 12px;border-top:1px solid rgba(255,255,255,0.12)}
+@media (max-width:1149px){.mast .social-text{display:none}}
+@media (min-width:1150px){.social-strip-text{display:none}}

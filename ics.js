@@ -2,6 +2,15 @@
 // eventLd() adds recommended schema.org Event fields for app.js and sports-app.js.
 (function (root) {
   const TZ = 'America/Detroit';
+  const noLink = (typeof module !== 'undefined' && module.exports)
+    ? require('./no-link-hosts.js')
+    : root.GRH_NO_LINK;
+  function publicLink(c) {
+    const raw = c && (c.affiliate || c.link);
+    if (noLink && typeof noLink.publicLink === 'function') return noLink.publicLink(raw);
+    const s = String(raw == null ? '' : raw).trim();
+    return /^https?:\/\//i.test(s) ? s : '';
+  }
   function to24(t) { // "7:30 PM" -> [19,30]; unknown -> [19,0]
     const m = /(\d{1,2}):?(\d{2})?\s*([AP]M)/i.exec(t || '');
     if (!m) return [19, 0];
@@ -28,9 +37,11 @@
   // A second show on the same date with the same title (matinee and evening) sets disambiguate
   // so the two cards, hash links, and calendar UIDs do not collapse into one.
   const id = c => {
-    const extra = c.disambiguate && c.time ? '-' + c.time : '';
+    // idTime: the time a listing had when it was first published, kept after a time correction so its id never changes.
+    const time = c.idTime || c.time;
+    const extra = c.disambiguate && time ? '-' + time : '';
     const f = slugAll(c.date + '-' + c.artist + extra);
-    return f.length <= 60 ? f : f.slice(0, 53).replace(/-$/, '') + '-' + hash(f + '|' + (c.time || ''));
+    return f.length <= 60 ? f : f.slice(0, 53).replace(/-$/, '') + '-' + hash(f + '|' + (time || ''));
   };
   function disambiguate(list) {
     const counts = {};
@@ -48,11 +59,15 @@
   const title = (c, mark) => (PREFIX[mark] || '') + c.artist;
   const markLines = mark => mark === 'going' ? ['STATUS:CONFIRMED'] : mark === 'interested' ? ['STATUS:TENTATIVE', 'TRANSP:TRANSPARENT'] : [];
   function vevent(c, mark) {
+    const link = publicLink(c);
+    const desc = link
+      ? `${c.genre}, ${c.time}. Tickets/info: ${link} (confirm details with the venue)`
+      : `${c.genre}, ${c.time}. (confirm details with the venue)`;
     return ['BEGIN:VEVENT', `UID:${id(c)}@gr-concerts`, `DTSTAMP:${(c.added || c.date).replace(/-/g, '')}T120000Z`,
       `DTSTART;TZID=${TZ}:${stamp(parts(c))}`, `DTEND;TZID=${TZ}:${stamp(parts(c, 3))}`,
       `SUMMARY:${esc(title(c, mark))}`, ...markLines(mark), `LOCATION:${esc(c.venue + ', Grand Rapids, MI')}`,
-      `DESCRIPTION:${esc(`${c.genre}, ${c.time}. Tickets/info: ${c.link} (confirm details with the venue)`)}`,
-      `URL:${c.link}`, 'END:VEVENT'];
+      `DESCRIPTION:${esc(desc)}`,
+      ...(link ? [`URL:${link}`] : []), 'END:VEVENT'];
   }
   function calendar(list, name, mark) {
     const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//GR Concerts//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
@@ -61,8 +76,9 @@
     return lines.map(fold).join('\r\n') + '\r\n';
   }
   function google(c, mark) {
+    const link = publicLink(c);
     const q = new URLSearchParams({ action: 'TEMPLATE', text: title(c, mark), dates: `${stamp(parts(c))}/${stamp(parts(c, 3))}`,
-      ctz: TZ, location: c.venue + ', Grand Rapids, MI', details: `Tickets/info: ${c.link}` });
+      ctz: TZ, location: c.venue + ', Grand Rapids, MI', details: link ? `Tickets/info: ${link}` : '' });
     return 'https://calendar.google.com/calendar/render?' + q;
   }
   if (typeof CONCERTS !== 'undefined') disambiguate(CONCERTS);
@@ -93,7 +109,7 @@
   // structured price, free:true, or admission field — never invented. availability is
   // omitted unless a dedicated listing field exists (none today; do not assume InStock).
   function eventLd(c, bio) {
-    const link = c.link && /^https?:\/\//i.test(c.link) ? c.link : '';
+    const link = publicLink(c);
     const out = { endDate: iso(parts(c, 3)), description: eventDescription(c, bio), image: BRAND_IMAGE };
     const price = c && Object.prototype.hasOwnProperty.call(c, 'price') ? offerPrice(c.price)
       : c && c.free === true ? 0

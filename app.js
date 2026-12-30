@@ -53,7 +53,7 @@
       <div class="read-maps">${GRMAP.buttons(c.venue)}</div>
       <p class="read-tags"><span class="tag read-tag">${h(c.genre)}</span></p>
       ${addedLine(c)}
-      ${GRPane.ticketsHTML(c.affiliate || c.link, 'Tickets', aff)}
+      ${GRPane.ticketsHTML(c.affiliate || c.link, c.label || 'Tickets', aff)}
       ${GRPane.bioHTML(bio ? [{ title: c.artist, text: bio.text, source: bio.source }] : [])}
       <div class="read-actions">${Marks.buttons(id)}<button type="button" class="b share" data-id="${id}" data-title="${h(share)}">Share</button>${GRPane.calHTML(id, GRICS.google(c))}</div>
     </article>`;
@@ -179,7 +179,7 @@
     '@context': 'https://schema.org', '@type': /^(Theater|Comedy|Musical|Live Show|Family Show)$/.test(c.genre) ? 'Event' : 'MusicEvent', name: c.artist, startDate: GRICS.startISO(c),
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: c.venue, address: { '@type': 'PostalAddress', ...((typeof VENUES !== 'undefined' && VENUES[c.venue]) ? { streetAddress: VENUES[c.venue] } : {}), addressLocality: 'Grand Rapids', addressRegion: 'MI', addressCountry: 'US' } },
-    performer: { '@type': 'PerformingGroup', name: c.artist }, url: c.link,
+    performer: { '@type': 'PerformingGroup', name: c.artist }, ...(c.link ? { url: c.link } : {}),
     ...GRICS.eventLd(c, BIO[c.artist] && BIO[c.artist].text)
   }));
   const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); document.head.appendChild(s);

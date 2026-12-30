@@ -12,7 +12,6 @@ const VENUES = {
   "The Stache (at The Intersection)": "The Intersection, 133 Cesar E. Chavez Ave SW, Grand Rapids, MI 49503",
   "Elevation (at The Intersection)": "The Intersection, 133 Cesar E. Chavez Ave SW, Grand Rapids, MI 49503",
   "The Mint (at The Intersection)": "The Intersection, 133 Cesar E. Chavez Ave SW, Grand Rapids, MI 49503",
-  "The Pyramid Scheme": "68 Commerce Ave SW, Grand Rapids, MI 49503",
   "The Big Room": "975 Ottawa Ave NW, Grand Rapids, MI 49503",
   "Frederik Meijer Gardens & Sculpture Park": "1000 E Beltline Ave NE, Grand Rapids, MI 49525",
   "St. Cecilia Music Center": "24 Ransom Ave NE, Grand Rapids, MI 49503",
@@ -28,6 +27,7 @@ const VENUES = {
   "Lab Theatre, Spoelhof University Center (Calvin University)": "Spoelhof University Center, 3201 Burton St SE, Grand Rapids, MI 49546",
   "Covenant Fine Arts Center (Calvin University)": "Covenant Fine Arts Center, 1795 Knollcrest Cir SE, Grand Rapids, MI 49546",
   "Covenant Fine Arts Center Auditorium": "Covenant Fine Arts Center, 1795 Knollcrest Cir SE, Grand Rapids, MI 49546",
+  "Covenant Fine Arts Center Recital Hall, Calvin University": "Covenant Fine Arts Center, 1795 Knollcrest Cir SE, Grand Rapids, MI 49546",
   "Mayflower Congregational Church": "2345 Robinson Rd SE, Grand Rapids, MI 49506",
   "Park Congregational Church": "10 E Park Pl NE, Grand Rapids, MI 49503",
   "Second Reformed Church (Zeeland)": "Second Reformed Church, 225 E Central Ave, Zeeland, MI 49464",
@@ -46,7 +46,7 @@ const VENUES = {
   "Dr. Grins (at The B.O.B.)": "The B.O.B., 20 Monroe Ave NW, Grand Rapids, MI 49503",
   "Acrisure Amphitheater": "201 Market Ave SW, Grand Rapids, MI 49503",
   "LMCU Ballpark": "4500 W River Dr NE, Comstock Park, MI 49321",
-  "Amway Stadium": "230 Winter Ave NW, Grand Rapids, MI 49504",
+  "Amway Stadium": "230 Winter Ave NW, Grand Rapids, MI 49503",
   "Park Theatre (Holland)": "Park Theatre, 248 S River Ave, Holland, MI 49423",
   "Jack H. Miller Center for Musical Arts": "Jack H. Miller Center for Musical Arts, 221 Columbia Ave, Holland, MI 49423",
   "Knickerbocker Theatre (Hope College)": "Knickerbocker Theatre, 86 E 8th St, Holland, MI 49423",
@@ -81,7 +81,6 @@ const VENUES = {
   "Downtown Lowell (S Broadway St to Main St)": "E Main St & S Broadway St, Lowell, MI 49331",
   "DeVos Performance Hall, 303 Monroe Ave NW, Grand Rapids": "DeVos Performance Hall, 303 Monroe Ave NW, Grand Rapids, MI 49503",
   "DeVos Place, 303 Monroe Ave NW": "DeVos Place, 303 Monroe Ave NW, Grand Rapids, MI 49503",
-  "The Pyramid Scheme, 68 Commerce Ave SW": "The Pyramid Scheme, 68 Commerce Ave SW, Grand Rapids, MI 49503",
   "High Tea GR, 1522 Wealthy St SE": "High Tea GR, 1522 Wealthy St SE, Grand Rapids, MI 49506",
   "Harmony Brewing & Wealthy St SE, 1551 Lake Dr SE, Eastown": "Harmony Brewing Company, 1551 Lake Dr SE, Grand Rapids, MI 49506",
   "Wicks Park & Corner of Butler & Mason St, Saugatuck": "Wicks Park, 449 Water St, Saugatuck, MI 49453",
@@ -101,6 +100,7 @@ const VENUES = {
   "Riverside Pavilion, 48 Water St, Saugatuck": "Riverside Pavilion, 48 Water St, Saugatuck, MI 49453",
   "Downtown Fennville, 100 S Maple St, Fennville": "Downtown Fennville, 100 S Maple St, Fennville, MI 49408",
   "Eastown Community Association office, 415 Ethel Ave SE, Eastown": "Eastown Community Association, 415 Ethel Ave SE, Grand Rapids, MI 49506",
+  "Michigan's Adventure, 1198 Riley Thompson Road, Muskegon": "Michigan's Adventure, 1198 Riley Thompson Road, Muskegon, MI 49445",
 };
 (function (root) {
   const NEAR = /\b(MI|Michigan|Grand Rapids|Grandville|Walker|Wyoming|Kentwood|Ada|Comstock Park|Rockford|Lowell|Allendale|Jenison|Hudsonville|Cascade|East Grand Rapids|Byron Center|Caledonia|Holland|Zeeland|Sparta|Cedar Springs|Belmont|Standale|Coopersville|Grand Haven|Dorr|Saugatuck|Douglas|Fennville|Wayland|Battle Creek|New Buffalo|Mt\.? Pleasant|Mount Pleasant)\b/;

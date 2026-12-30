@@ -1,0 +1,122 @@
+{
+  "title": "Grand Rapids Happenings — this week",
+  "home": "https://grhappenings.com/",
+  "timezone": "America/Detroit",
+  "week_start": "2026-12-30",
+  "week_end": "2027-01-03",
+  "generated": "2026-12-30T06:08:58-05:00",
+  "commit": "a1b48b7",
+  "status": "checked",
+  "events": [
+    {
+      "corridor": "seasonal",
+      "title": "Victorian Christmas & Winter Afternoon Tea at High Tea GR",
+      "venue": "High Tea GR, 1522 Wealthy St SE",
+      "date": "2026-12-03",
+      "genre": "Holiday Tea",
+      "url": "https://grhappenings.com/seasonal?event=ev-2026-12-03-victorian-christmas-winter-afternoon-tea-at-high-",
+      "source": "https://www.highteagr.com/events/victorian-christmas-winter-themed-menu",
+      "status": "verified",
+      "end": "2027-01-31",
+      "when": "Dec 3–Jan 31 · Thu 11 AM–5:30 PM, Fri–Sun 10 AM–5:30 PM (last seating 4 PM) · Full Afternoon Tea $45, Half $30, Fairy Tea (8 & under) $22",
+      "id": "seasonal|2026-12-03|High Tea GR, 1522 Wealthy St SE|Victorian Christmas & Winter Afternoon Tea at High Tea GR"
+    },
+    {
+      "corridor": "concerts",
+      "title": "Neon Lights Vegas Nights – New Year's Eve Party (live band & DJ TBA, Entertainment Hall)",
+      "venue": "Soaring Eagle Casino & Resort",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "genre": "Dance Party",
+      "url": "https://grhappenings.com/?event=show-2026-12-31-neon-lights-vegas-nights-new-year-s-eve-pa-18h4l4",
+      "source": "https://soaringeaglecasino.com/events/neon-lights-vegas-nights/",
+      "status": "verified",
+      "id": "concerts|2026-12-31|Soaring Eagle Casino & Resort|Neon Lights Vegas Nights – New Year's Eve Party (live band & DJ TBA, Entertainment Hall)"
+    },
+    {
+      "corridor": "concerts",
+      "title": "New Year's Eve DJ Pool Party (Wawyé Oasis)",
+      "venue": "Gun Lake Casino Resort",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "genre": "Dance Party",
+      "url": "https://grhappenings.com/?event=show-2026-12-31-new-year-s-eve-dj-pool-party-wawye-oasis",
+      "source": "https://gunlakecasino.com/event/nye-dj-pool-party/",
+      "status": "verified",
+      "id": "concerts|2026-12-31|Gun Lake Casino Resort|New Year's Eve DJ Pool Party (Wawyé Oasis)"
+    },
+    {
+      "corridor": "concerts",
+      "title": "NYE Countdown with Brena (131 Sportsbar & Lounge)",
+      "venue": "Gun Lake Casino Resort",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "genre": "Live Music",
+      "url": "https://grhappenings.com/?event=show-2026-12-31-nye-countdown-with-brena-131-sportsbar-lounge",
+      "source": "https://gunlakecasino.com/entertainment/",
+      "status": "verified",
+      "id": "concerts|2026-12-31|Gun Lake Casino Resort|NYE Countdown with Brena (131 Sportsbar & Lounge)"
+    },
+    {
+      "corridor": "concerts",
+      "title": "DJ Ron E Roc – NYE (free; Social Bar & Lounge)",
+      "venue": "Gun Lake Casino Resort",
+      "date": "2026-12-31",
+      "time": "10:00 PM",
+      "genre": "DJ",
+      "url": "https://grhappenings.com/?event=show-2026-12-31-dj-ron-e-roc-nye-free-social-bar-lounge",
+      "source": "https://gunlakecasino.com/event/dj-ron-e-roc-3/",
+      "status": "verified",
+      "id": "concerts|2026-12-31|Gun Lake Casino Resort|DJ Ron E Roc – NYE (free; Social Bar & Lounge)"
+    },
+    {
+      "corridor": "concerts",
+      "title": "Rachelle Rae (Ascend Lounge)",
+      "venue": "Soaring Eagle Casino & Resort",
+      "date": "2026-12-31",
+      "time": "10:00 PM",
+      "genre": "Live Music",
+      "url": "https://grhappenings.com/?event=show-2026-12-31-rachelle-rae-ascend-lounge",
+      "source": "https://soaringeaglecasino.com/events/rachelle-rae/2026-12-31/",
+      "status": "verified",
+      "id": "concerts|2026-12-31|Soaring Eagle Casino & Resort|Rachelle Rae (Ascend Lounge)"
+    },
+    {
+      "corridor": "seasonal",
+      "title": "Coral Gables NYE Celebration with Fireworks",
+      "venue": "Coral Gables, 220 Water St, Saugatuck",
+      "date": "2026-12-31",
+      "genre": "Holiday Celebration",
+      "url": "https://grhappenings.com/seasonal?event=ev-2026-12-31-coral-gables-nye-celebration-with-fireworks",
+      "source": "https://saugatuck.com/event/coral-gables-nye-celebration-with-fireworks/",
+      "status": "not-checked",
+      "end": "2026-12-31",
+      "when": "Thu Dec 31 · 9:00 PM–1:00 AM",
+      "id": "seasonal|2026-12-31|Coral Gables, 220 Water St, Saugatuck|Coral Gables NYE Celebration with Fireworks"
+    },
+    {
+      "corridor": "concerts",
+      "title": "An Evening with Niko Moon (Wawyé Oasis)",
+      "venue": "Gun Lake Casino Resort",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "genre": "Country",
+      "url": "https://grhappenings.com/?event=show-2027-01-02-an-evening-with-niko-moon-wawye-oasis",
+      "source": "https://gunlakecasino.com/event/an-evening-with-niko-moon/",
+      "status": "verified",
+      "id": "concerts|2027-01-02|Gun Lake Casino Resort|An Evening with Niko Moon (Wawyé Oasis)"
+    },
+    {
+      "corridor": "concerts",
+      "title": "Funkle Jesse – Party Hits (131 Sportsbar & Lounge)",
+      "venue": "Gun Lake Casino Resort",
+      "date": "2027-01-02",
+      "time": "9:00 PM",
+      "genre": "Party Band",
+      "url": "https://grhappenings.com/?event=show-2027-01-02-funkle-jesse-party-hits-131-sportsbar-lounge",
+      "source": "https://gunlakecasino.com/event/funkle-jesse-2/",
+      "status": "verified",
+      "id": "concerts|2027-01-02|Gun Lake Casino Resort|Funkle Jesse – Party Hits (131 Sportsbar & Lounge)"
+    }
+  ]
+}

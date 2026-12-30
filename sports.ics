@@ -24,64 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-08-grand-rapids-gold-vs-wisconsin-herd@gr-concerts
-DTSTAMP:20261020T120000Z
-DTSTART;TZID=America/Detroit:20261208T190000
-DTEND;TZID=America/Detroit:20261208T220000
-SUMMARY:Grand Rapids Gold vs. Wisconsin Herd
-LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-grand-rapids-griffins-vs-milwaukee-admirals@gr-concerts
-DTSTAMP:20261020T120000Z
-DTSTART;TZID=America/Detroit:20261218T190000
-DTEND;TZID=America/Detroit:20261218T220000
-SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
-LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
- venue.net/events/S (confirm details with the venue)
-URL:https://griffinshockey.evenue.net/events/S
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-grand-rapids-griffins-vs-milwaukee-admirals@gr-concerts
-DTSTAMP:20261020T120000Z
-DTSTART;TZID=America/Detroit:20261219T190000
-DTEND;TZID=America/Detroit:20261219T220000
-SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
-LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Hockey (AHL)\, 7:00 PM. Tickets/info: https://griffinshockey.e
- venue.net/events/S (confirm details with the venue)
-URL:https://griffinshockey.evenue.net/events/S
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-grand-rapids-gold-vs-osceola-magic@gr-concerts
-DTSTAMP:20261020T120000Z
-DTSTART;TZID=America/Detroit:20261227T150000
-DTEND;TZID=America/Detroit:20261227T180000
-SUMMARY:Grand Rapids Gold vs. Osceola Magic
-LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 3:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-great-lakes-invitational-semifinals-michig-e4qd4a@gr-concer
- ts
-DTSTAMP:20261023T120000Z
-DTSTART;TZID=America/Detroit:20261229T153000
-DTEND;TZID=America/Detroit:20261229T183000
-SUMMARY:Great Lakes Invitational — Semifinals: Michigan Tech vs. Western M
- ichigan (3:30 PM) & Michigan State vs. Lindenwood (7:00 PM)
-LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Hockey (NCAA)\, 3:30 PM & 7:00 PM. Tickets/info: https://www.v
- anandelarena.com/events/2026/great-lakes-invitational (confirm details wi
- th the venue)
-URL:https://www.vanandelarena.com/events/2026/great-lakes-invitational
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-great-lakes-invitational-third-place-game-1e6jum@gr-concert
  s
 DTSTAMP:20261023T120000Z
@@ -113,9 +55,8 @@ DTSTART;TZID=America/Detroit:20270101T190000
 DTEND;TZID=America/Detroit:20270101T220000
 SUMMARY:Grand Rapids Gold vs. Windy City Bulls
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-grand-rapids-gold-vs-windy-city-bulls@gr-concerts
@@ -124,9 +65,8 @@ DTSTART;TZID=America/Detroit:20270102T190000
 DTEND;TZID=America/Detroit:20270102T220000
 SUMMARY:Grand Rapids Gold vs. Windy City Bulls
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-grand-rapids-gold-vs-long-island-nets@gr-concerts
@@ -135,9 +75,8 @@ DTSTART;TZID=America/Detroit:20270105T190000
 DTEND;TZID=America/Detroit:20270105T220000
 SUMMARY:Grand Rapids Gold vs. Long Island Nets
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-grand-rapids-gold-vs-college-park-skyhawks@gr-concerts
@@ -146,9 +85,8 @@ DTSTART;TZID=America/Detroit:20270106T190000
 DTEND;TZID=America/Detroit:20270106T220000
 SUMMARY:Grand Rapids Gold vs. College Park Skyhawks
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-grand-rapids-rise-vs-orlando-valkyries@gr-concerts
@@ -157,9 +95,7 @@ DTSTART;TZID=America/Detroit:20270107T190000
 DTEND;TZID=America/Detroit:20270107T220000
 SUMMARY:Grand Rapids Rise vs. Orlando Valkyries
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-grand-rapids-gold-vs-college-park-skyhawks@gr-concerts
@@ -168,9 +104,8 @@ DTSTART;TZID=America/Detroit:20270108T190000
 DTEND;TZID=America/Detroit:20270108T220000
 SUMMARY:Grand Rapids Gold vs. College Park Skyhawks
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-grand-rapids-griffins-vs-iowa-wild@gr-concerts
@@ -201,9 +136,7 @@ DTSTART;TZID=America/Detroit:20270114T190000
 DTEND;TZID=America/Detroit:20270114T220000
 SUMMARY:Grand Rapids Rise vs. Columbus Fury
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-grand-rapids-griffins-vs-hamilton-hammers@gr-concerts
@@ -234,9 +167,8 @@ DTSTART;TZID=America/Detroit:20270119T190000
 DTEND;TZID=America/Detroit:20270119T220000
 SUMMARY:Grand Rapids Gold vs. Motor City Cruise
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-grand-rapids-griffins-vs-cleveland-monsters@gr-concerts
@@ -256,9 +188,7 @@ DTSTART;TZID=America/Detroit:20270128T190000
 DTEND;TZID=America/Detroit:20270128T220000
 SUMMARY:Grand Rapids Rise vs. Minnesota Forge
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-grand-rapids-griffins-vs-chicago-wolves@gr-concerts
@@ -274,13 +204,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-grand-rapids-rise-vs-atlanta-vibe@gr-concerts
 DTSTAMP:20261031T120000Z
-DTSTART;TZID=America/Detroit:20270130T190000
-DTEND;TZID=America/Detroit:20270130T220000
+DTSTART;TZID=America/Detroit:20270130T160000
+DTEND;TZID=America/Detroit:20270130T190000
 SUMMARY:Grand Rapids Rise vs. Atlanta Vibe
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 4:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31-grand-rapids-griffins-vs-rockford-icehogs@gr-concerts
@@ -300,9 +228,8 @@ DTSTART;TZID=America/Detroit:20270202T190000
 DTEND;TZID=America/Detroit:20270202T220000
 SUMMARY:Grand Rapids Gold vs. Westchester Knicks
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-grand-rapids-griffins-vs-toronto-marlies@gr-concerts
@@ -322,9 +249,8 @@ DTSTART;TZID=America/Detroit:20270205T190000
 DTEND;TZID=America/Detroit:20270205T220000
 SUMMARY:Grand Rapids Gold vs. Westchester Knicks
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-grand-rapids-griffins-vs-iowa-wild@gr-concerts
@@ -344,9 +270,8 @@ DTSTART;TZID=America/Detroit:20270209T190000
 DTEND;TZID=America/Detroit:20270209T220000
 SUMMARY:Grand Rapids Gold vs. Laketown Squadron
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-grand-rapids-gold-vs-laketown-squadron@gr-concerts
@@ -355,9 +280,8 @@ DTSTART;TZID=America/Detroit:20270211T190000
 DTEND;TZID=America/Detroit:20270211T220000
 SUMMARY:Grand Rapids Gold vs. Laketown Squadron
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-grand-rapids-griffins-vs-texas-stars@gr-concerts
@@ -377,20 +301,17 @@ DTSTART;TZID=America/Detroit:20270213T190000
 DTEND;TZID=America/Detroit:20270213T220000
 SUMMARY:Grand Rapids Gold vs. Raptors 905
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14-grand-rapids-rise-vs-omaha-supernovas@gr-concerts
 DTSTAMP:20261031T120000Z
-DTSTART;TZID=America/Detroit:20270214T190000
-DTEND;TZID=America/Detroit:20270214T220000
+DTSTART;TZID=America/Detroit:20270214T140000
+DTEND;TZID=America/Detroit:20270214T170000
 SUMMARY:Grand Rapids Rise vs. Omaha Supernovas
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 2:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-grand-rapids-rise-vs-dc-flight@gr-concerts
@@ -399,20 +320,16 @@ DTSTART;TZID=America/Detroit:20270224T190000
 DTEND;TZID=America/Detroit:20270224T220000
 SUMMARY:Grand Rapids Rise vs. DC Flight
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-grand-rapids-rise-vs-dallas-pulse@gr-concerts
 DTSTAMP:20261031T120000Z
-DTSTART;TZID=America/Detroit:20270226T190000
-DTEND;TZID=America/Detroit:20270226T220000
+DTSTART;TZID=America/Detroit:20270226T200000
+DTEND;TZID=America/Detroit:20270226T230000
 SUMMARY:Grand Rapids Rise vs. Dallas Pulse
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 8:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-grand-rapids-griffins-vs-texas-stars@gr-concerts
@@ -432,9 +349,8 @@ DTSTART;TZID=America/Detroit:20270302T110000
 DTEND;TZID=America/Detroit:20270302T140000
 SUMMARY:Grand Rapids Gold vs. Maine Celtics
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 11:00 AM. Tickets/info: https://ww
- w.gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 11:00 AM. (confirm details with th
+ e venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03-grand-rapids-griffins-vs-texas-stars@gr-concerts
@@ -454,9 +370,8 @@ DTSTART;TZID=America/Detroit:20270304T190000
 DTEND;TZID=America/Detroit:20270304T220000
 SUMMARY:Grand Rapids Gold vs. Maine Celtics
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-grand-rapids-griffins-vs-iowa-wild@gr-concerts
@@ -476,9 +391,8 @@ DTSTART;TZID=America/Detroit:20270309T190000
 DTEND;TZID=America/Detroit:20270309T220000
 SUMMARY:Grand Rapids Gold vs. Raptors 905
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-grand-rapids-griffins-vs-cleveland-monsters@gr-concerts
@@ -498,9 +412,7 @@ DTSTART;TZID=America/Detroit:20270317T190000
 DTEND;TZID=America/Detroit:20270317T220000
 SUMMARY:Grand Rapids Rise vs. Atlanta Vibe
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-grand-rapids-griffins-vs-rockford-icehogs@gr-concerts
@@ -531,20 +443,17 @@ DTSTART;TZID=America/Detroit:20270320T120000
 DTEND;TZID=America/Detroit:20270320T150000
 SUMMARY:Grand Rapids Gold vs. Long Island Nets
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 12:00 PM. Tickets/info: https://ww
- w.gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 12:00 PM. (confirm details with th
+ e venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21-grand-rapids-rise-vs-los-angeles-thunder@gr-concerts
 DTSTAMP:20261031T120000Z
-DTSTART;TZID=America/Detroit:20270321T190000
-DTEND;TZID=America/Detroit:20270321T220000
+DTSTART;TZID=America/Detroit:20270321T140000
+DTEND;TZID=America/Detroit:20270321T170000
 SUMMARY:Grand Rapids Rise vs. Los Angeles Thunder
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 2:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-grand-rapids-griffins-vs-chicago-wolves@gr-concerts
@@ -575,9 +484,8 @@ DTSTART;TZID=America/Detroit:20270327T190000
 DTEND;TZID=America/Detroit:20270327T220000
 SUMMARY:Grand Rapids Gold vs. Osceola Magic
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. Tickets/info: https://www
- .gofevo.com/group/2026274315?ref=W (confirm details with the venue)
-URL:https://www.gofevo.com/group/2026274315?ref=W
+DESCRIPTION:Basketball (NBA G League)\, 7:00 PM. (confirm details with the
+  venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-grand-rapids-griffins-vs-colorado-eagles@gr-concerts
@@ -640,13 +548,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04-grand-rapids-rise-vs-indy-ignite@gr-concerts
 DTSTAMP:20261031T120000Z
-DTSTART;TZID=America/Detroit:20270404T190000
-DTEND;TZID=America/Detroit:20270404T220000
+DTSTART;TZID=America/Detroit:20270404T140000
+DTEND;TZID=America/Detroit:20270404T170000
 SUMMARY:Grand Rapids Rise vs. Indy Ignite
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 2:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07-grand-rapids-rise-vs-norcal-rumble@gr-concerts
@@ -655,9 +561,7 @@ DTSTART;TZID=America/Detroit:20270407T190000
 DTEND;TZID=America/Detroit:20270407T220000
 SUMMARY:Grand Rapids Rise vs. NorCal Rumble
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10-grand-rapids-rise-vs-vegas-thrill@gr-concerts
@@ -666,9 +570,19 @@ DTSTART;TZID=America/Detroit:20270410T190000
 DTEND;TZID=America/Detroit:20270410T220000
 SUMMARY:Grand Rapids Rise vs. Vegas Thrill
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 7:00 PM. (confirm details with the venue)
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-michigan-vs-michigan-state-men-s-women-s-s-xol2xg@gr-concer
+ ts
+DTSTAMP:20261217T120000Z
+DTSTART;TZID=America/Detroit:20270410T131500
+DTEND;TZID=America/Detroit:20270410T161500
+SUMMARY:Michigan vs. Michigan State Men's & Women's Soccer Exhibition Doub
+ leheader — Michigan vs. Michigan State
+LOCATION:Amway Stadium\, Grand Rapids\, MI
+DESCRIPTION:Soccer (NCAA exhibition)\, 1:15 PM. (confirm details with the 
+ venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
@@ -697,11 +611,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-west-michigan-whitecaps-vs-south-bend-cubs@gr-concerts
 DTSTAMP:20261025T120000Z
-DTSTART;TZID=America/Detroit:20270415T120700
-DTEND;TZID=America/Detroit:20270415T150700
+DTSTART;TZID=America/Detroit:20270415T120500
+DTEND;TZID=America/Detroit:20270415T150500
 SUMMARY:West Michigan Whitecaps vs. South Bend Cubs
 LOCATION:LMCU Ballpark\, Grand Rapids\, MI
-DESCRIPTION:Baseball (MiLB\, High-A)\, 12:07 PM. Tickets/info: https://www
+DESCRIPTION:Baseball (MiLB\, High-A)\, 12:05 PM. Tickets/info: https://www
  .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
   the venue)
 URL:https://www.milb.com/west-michigan/tickets/single-game-tickets
@@ -745,13 +659,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-grand-rapids-rise-vs-dc-flight@gr-concerts
 DTSTAMP:20261031T120000Z
-DTSTART;TZID=America/Detroit:20270418T190000
-DTEND;TZID=America/Detroit:20270418T220000
+DTSTART;TZID=America/Detroit:20270418T140000
+DTEND;TZID=America/Detroit:20270418T170000
 SUMMARY:Grand Rapids Rise vs. DC Flight
 LOCATION:Van Andel Arena\, Grand Rapids\, MI
-DESCRIPTION:Volleyball (MLV)\, Time TBA. Tickets/info: https://mlvb.com/te
- ams/grand-rapids-rise/schedule (confirm details with the venue)
-URL:https://mlvb.com/teams/grand-rapids-rise/schedule
+DESCRIPTION:Volleyball (MLV)\, 2:00 PM. (confirm details with the venue)
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
@@ -768,11 +680,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-west-michigan-whitecaps-vs-lake-county-captains@gr-concerts
 DTSTAMP:20261025T120000Z
-DTSTART;TZID=America/Detroit:20270428T120700
-DTEND;TZID=America/Detroit:20270428T150700
+DTSTART;TZID=America/Detroit:20270428T120500
+DTEND;TZID=America/Detroit:20270428T150500
 SUMMARY:West Michigan Whitecaps vs. Lake County Captains
 LOCATION:LMCU Ballpark\, Grand Rapids\, MI
-DESCRIPTION:Baseball (MiLB\, High-A)\, 12:07 PM. Tickets/info: https://www
+DESCRIPTION:Baseball (MiLB\, High-A)\, 12:05 PM. Tickets/info: https://www
  .milb.com/west-michigan/tickets/single-game-tickets (confirm details with
   the venue)
 URL:https://www.milb.com/west-michigan/tickets/single-game-tickets

@@ -82,9 +82,11 @@
     return `<div class="read-cals"><button type="button" class="b ics" data-id="${escape(id)}" aria-label="Add to Apple Calendar" title="Add to Apple Calendar">${APPLE}<span>Apple</span></button><a class="b gcal" data-id="${escape(id)}" href="${escape(href || '#')}" target="_blank" rel="noopener" aria-label="Add to Google Calendar" title="Add to Google Calendar">${GOOGLE}<span>Google</span></a></div>`;
   }
   function ticketsHTML(href, label, affiliate) {
+    const raw = String(href == null ? '' : href).trim();
+    if (!/^https?:\/\//i.test(raw) || (typeof GRH_NO_LINK !== 'undefined' && GRH_NO_LINK.urlIsNoLink(raw))) return '';
     const rel = affiliate ? 'sponsored noopener' : 'noopener';
-    const note = affiliate ? '<p class="read-ftc">Affiliate link. We may earn a small commission at no extra cost to you. <a href="about.html#disclosure">Learn more</a>.</p>' : '';
-    return `<p class="read-cta"><a class="b primary read-tickets" href="${escape(href)}" target="_blank" rel="${rel}">${escape(label || 'Tickets')}</a></p>${note}`;
+    const note = affiliate ? '<p class="read-ftc">Affiliate link. We may earn a small commission at no extra cost to you.</p>' : '';
+    return `<p class="read-cta"><a class="b primary read-tickets" href="${escape(raw)}" target="_blank" rel="${rel}">${escape(label || 'Tickets')}</a></p>${note}`;
   }
   function scrollRowInto(row) {
     const pane = row.closest('.listpane');
