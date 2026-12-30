@@ -1,0 +1,41 @@
+name: Publish redirect to grhappenings.com
+
+# This backup copy is retired. The job replaces everything on gh-pages with
+# the redirect/ folder. Manual runs only; no schedule.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-redirect
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: pages
+      - name: Publish only the redirect files
+        run: |
+          set -euo pipefail
+          for f in index.html 404.html; do grep -q 'l.replace("https://grhappenings.com"' "src/redirect/$f"; done
+          cd pages
+          git rm -rq --ignore-unmatch .
+          cp ../src/redirect/index.html ../src/redirect/404.html .
+          touch .nojekyll
+          git add -A
+          test "$(git ls-files | LC_ALL=C sort | tr '\n' ' ')" = ".nojekyll 404.html index.html "
+          if git diff --cached --quiet; then echo "Already published."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Replace backup copy with a redirect to grhappenings.com"
+          git push origin HEAD:gh-pages

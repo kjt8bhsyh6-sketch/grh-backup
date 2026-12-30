@@ -1,2 +1,2 @@
 # grh-backup
-Static backup copy of the live grhappenings.com site (GitHub Pages, noindex). Not the live site.
+Retired backup copy of grhappenings.com. The published page only redirects to https://grhappenings.com/.
