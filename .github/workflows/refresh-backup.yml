@@ -25,19 +25,21 @@ jobs:
           ref: gh-pages
           path: backup
 
-      - name: Check out live-site source list (gr-concerts main, file list only)
-        uses: actions/checkout@v4
-        with:
-          repository: kjt8bhsyh6-sketch/gr-concerts
-          ref: main
-          path: src
-
       - name: Download live files and apply backup edits
         run: |
           set -euo pipefail
           mkdir -p out
-          (cd src && git ls-files) | grep -v -E '^(worker|scripts|docs|data|\.github)/' \
-            | grep -v -E '^(\.gitignore|EDITING\.md|_headers|_redirects)$' > files.txt
+          # The file list comes from the backup itself, so this job never needs the site's code repository.
+          (cd backup && git ls-files) | grep -v -E '^(\.nojekyll|robots\.txt)$' > files.txt
+          test "$(wc -l < files.txt)" -ge 40
+          # Follow new scripts, styles and pages the live pages point to.
+          : > pages.txt
+          for p in index sports seasonal classes craft-shows about app submit support terms privacy app-privacy sponsors; do
+            curl -sfL "https://grhappenings.com/$p" >> pages.txt || { echo "page failed: $p"; exit 1; }
+          done
+          { grep -oE '(src|href)="/?[A-Za-z0-9_.-][A-Za-z0-9_./-]*\.(js|css|html|ics|json|xml|webp|png|svg|webmanifest)(\?v=[0-9]+)?"' pages.txt || true; } \
+            | sed -E 's/^(src|href)="\/?//; s/(\?v=[0-9]+)?"$//' | { grep -v -E '^(cdn-cgi|\.\.)' || true; } >> files.txt
+          sort -u -o files.txt files.txt
           while read -r f; do
             mkdir -p "out/$(dirname "$f")"
             curl -sfL -o "out/$f" "https://grhappenings.com/$f" || { echo "download failed: $f"; exit 1; }
